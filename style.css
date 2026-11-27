@@ -1,0 +1,128 @@
+/* RESET BÁSICO Y ESTILOS GENERALES */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #7397bb;
+  color: #4b4b75;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL CON BORDES REDONDEADOS (Como el diagrama) */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #bfaecf;
+  border: 2px solid #9b91c7;
+  border-radius: 20px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* 1. CABECERA (Color Naranja) */
+.header {
+  background-color: #ffc078;
+  color: #4a2c00;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* ESTRUCTURA FLEXIBLE PARA BODY + SIDEBAR */
+.main-layout {
+  display: flex;
+  gap: 15px;
+}
+
+/* 2. BODY (Color Azul Claro) */
+.body-content {
+  flex: 2;
+  background-color: #a5d8ff;
+  color: #003366;
+  padding: 25px;
+  border-radius: 12px;
+  min-height: 350px;
+}
+
+.body-content h2 {
+  margin-bottom: 15px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* 3. SIDEBAR CON IMAGEN (Color Morado Claro) */
+.sidebar {
+  flex: 1;
+  background-color: #d0bfff;
+  color: #3b1178;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.image-container {
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+.caption {
+  font-size: 0.85rem;
+  margin-top: 8px;
+  color: #555;
+  font-weight: bold;
+}
+
+/* 4. FOOTER (Color Rojo/Rosa Claro) */
+.footer {
+  background-color: #ffc9c9;
+  color: #660000;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* DISEÑO RESPONSIVO PARA MÓVILES */
+@media (max-width: 650px) {
+  .main-layout {
+    flex-direction: column;
+  }
+}
